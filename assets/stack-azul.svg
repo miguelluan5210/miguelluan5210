@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-label="Ferramentas: DADOS E BI: Power BI, DAX, Power Query, SQL, SQL Server, Databricks, Excel; CIÊNCIA DE DADOS: Python, pandas, NumPy, Jupyter, Estatística, IA aplicada à indústria; APPS E AUTOMAÇÃO: Power Apps, Power Fx, Power Automate, SharePoint, VBA; DESENVOLVIMENTO: TypeScript, Three.js, Git, GitHub; PROCESSO E QUALIDADE: Análise de processos, Indicadores (KPI), Melhoria contínua, Padronização, Auditoria de processo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F7FC"/>
+      <stop offset="1" stop-color="#E6ECFB"/>
+    </linearGradient>
+    <pattern id="brush" width="6" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0.5" x2="6" y2="0.5" stroke="#FFFFFF" stroke-opacity="0"/>
+      <line x1="0" y1="2.5" x2="6" y2="2.5" stroke="#000000" stroke-opacity="0"/>
+    </pattern>
+    <radialGradient id="rivet" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#B5B0A6"/>
+      <stop offset="1" stop-color="#7A756B"/>
+    </radialGradient>
+    <style>
+      @font-face { font-family: 'Osw4'; src: url(data:font/woff;base64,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) format('woff'); }
+      @font-face { font-family: 'Osw6'; src: url(data:font/woff;base64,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) format('woff'); }
+      .o4 { font-family: 'Osw4', 'Segoe UI', Arial, sans-serif; }
+      .o6 { font-family: 'Osw6', 'Segoe UI', Arial, sans-serif; font-weight: 700; }
+      .bt { font-family: 'Bit', 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="336" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="336" rx="16" fill="url(#brush)"/>
+  <rect x="0.5" y="0.5" width="1199" height="335" rx="16" fill="none" stroke="#D5DEF5" stroke-width="1"/>
+  
+  
+    <text x="48" y="64" class="o6" fill="#113CEA" font-size="13" letter-spacing="2.5">DADOS E BI</text>
+  <rect x="270" y="44" width="100" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="296" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Power BI</text>
+  <rect x="380" y="44" width="69" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="380" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="395" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="406" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">DAX</text>
+  <rect x="459" y="44" width="131" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="459" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="474" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="485" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Power Query</text>
+  <rect x="600" y="44" width="68" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="600" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="615" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="626" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">SQL</text>
+  <rect x="678" y="44" width="118" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="678" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="693" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="704" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">SQL Server</text>
+  <rect x="806" y="44" width="116" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="806" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="821" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="832" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Databricks</text>
+  <rect x="932" y="44" width="77" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="932" y="44" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="947" cy="59.0" r="3" fill="#113CEA"/>
+  <text x="958" y="64.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Excel</text>
+  <line x1="48" y1="82" x2="1152" y2="82" stroke="#D5DEF5" stroke-dasharray="2 4"/>
+  <text x="48" y="110" class="o6" fill="#113CEA" font-size="13" letter-spacing="2.5">CIÊNCIA DE DADOS</text>
+  <rect x="270" y="90" width="90" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="296" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Python</text>
+  <rect x="370" y="90" width="92" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="370" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="385" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="396" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">pandas</text>
+  <rect x="472" y="90" width="90" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="472" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="487" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="498" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">NumPy</text>
+  <rect x="572" y="90" width="95" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="572" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="587" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="598" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Jupyter</text>
+  <rect x="677" y="90" width="114" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="677" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="692" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="703" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Estatística</text>
+  <rect x="801" y="90" width="196" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="801" y="90" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="816" cy="105.0" r="3" fill="#113CEA"/>
+  <text x="827" y="110.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">IA aplicada à indústria</text>
+  <line x1="48" y1="128" x2="1152" y2="128" stroke="#D5DEF5" stroke-dasharray="2 4"/>
+  <text x="48" y="156" class="o6" fill="#113CEA" font-size="13" letter-spacing="2.5">APPS E AUTOMAÇÃO</text>
+  <rect x="270" y="136" width="124" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="136" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="151.0" r="3" fill="#113CEA"/>
+  <text x="296" y="156.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Power Apps</text>
+  <rect x="404" y="136" width="103" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="404" y="136" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="419" cy="151.0" r="3" fill="#113CEA"/>
+  <text x="430" y="156.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Power Fx</text>
+  <rect x="517" y="136" width="158" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="517" y="136" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="532" cy="151.0" r="3" fill="#113CEA"/>
+  <text x="543" y="156.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Power Automate</text>
+  <rect x="685" y="136" width="116" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="685" y="136" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="700" cy="151.0" r="3" fill="#113CEA"/>
+  <text x="711" y="156.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">SharePoint</text>
+  <rect x="811" y="136" width="69" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="811" y="136" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="826" cy="151.0" r="3" fill="#113CEA"/>
+  <text x="837" y="156.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">VBA</text>
+  <line x1="48" y1="174" x2="1152" y2="174" stroke="#D5DEF5" stroke-dasharray="2 4"/>
+  <text x="48" y="202" class="o6" fill="#113CEA" font-size="13" letter-spacing="2.5">DESENVOLVIMENTO</text>
+  <rect x="270" y="182" width="117" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="182" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="197.0" r="3" fill="#113CEA"/>
+  <text x="296" y="202.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">TypeScript</text>
+  <rect x="397" y="182" width="95" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="397" y="182" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="412" cy="197.0" r="3" fill="#113CEA"/>
+  <text x="423" y="202.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Three.js</text>
+  <rect x="502" y="182" width="61" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="502" y="182" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="517" cy="197.0" r="3" fill="#113CEA"/>
+  <text x="528" y="202.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Git</text>
+  <rect x="573" y="182" width="89" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="573" y="182" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="588" cy="197.0" r="3" fill="#113CEA"/>
+  <text x="599" y="202.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">GitHub</text>
+  <line x1="48" y1="220" x2="1152" y2="220" stroke="#D5DEF5" stroke-dasharray="2 4"/>
+  <text x="48" y="248" class="o6" fill="#113CEA" font-size="13" letter-spacing="2.5">PROCESSO E QUALIDADE</text>
+  <rect x="270" y="228" width="190" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="228" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="243.0" r="3" fill="#113CEA"/>
+  <text x="296" y="248.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Análise de processos</text>
+  <rect x="470" y="228" width="160" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="470" y="228" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="485" cy="243.0" r="3" fill="#113CEA"/>
+  <text x="496" y="248.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Indicadores (KPI)</text>
+  <rect x="640" y="228" width="166" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="640" y="228" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="655" cy="243.0" r="3" fill="#113CEA"/>
+  <text x="666" y="248.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Melhoria contínua</text>
+  <rect x="816" y="228" width="135" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="816" y="228" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="831" cy="243.0" r="3" fill="#113CEA"/>
+  <text x="842" y="248.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Padronização</text>
+  <rect x="270" y="268" width="197" height="30" rx="2" fill="#FFFFFF" stroke="#D5DEF5"/>
+  <rect x="270" y="268" width="3" height="30" fill="#113CEA" fill-opacity="0"/>
+  <circle cx="285" cy="283.0" r="3" fill="#113CEA"/>
+  <text x="296" y="288.5" class="o4" fill="#0F1B3D" font-size="15" letter-spacing="0">Auditoria de processo</text>
+</svg>
