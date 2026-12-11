@@ -18,7 +18,7 @@ Boa parte do que desenvolvi substituiu planilhas e relatórios manuais por siste
 ## Ferramentas
 
 <p align="center">
-  <img src="assets/stack-azul.svg" alt="Ferramentas: Power BI, DAX, Power Query, SQL, SQL Server, Databricks, Excel, Python, pandas, NumPy, Jupyter, Estatística, IA aplicada à indústria, Power Apps, Power Fx, Power Automate, SharePoint, VBA, TypeScript, Three.js, Git, GitHub, análise de processos, indicadores, melhoria contínua, padronização, auditoria de processo" width="100%">
+  <img src="assets/stack-azul.svg" alt="Ferramentas: Power BI, DAX, Power Query, SQL, SQL Server, Databricks, Excel, Python, pandas, NumPy, Jupyter, Estatística, IA aplicada à indústria, Power Apps, Power Fx, Power Automate, SharePoint, VBA, TypeScript, Three.js, OpenCV, Streamlit, Git, GitHub, análise de processos, indicadores, melhoria contínua, padronização, auditoria de processo" width="100%">
 </p>
 
 <p align="center"><img src="assets/divider-azul.svg" alt="" width="100%"></p>
