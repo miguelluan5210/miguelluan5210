@@ -25,6 +25,7 @@ Boa parte do que desenvolvi substituiu planilhas e relatórios manuais por siste
 - **Engenharia de Processos** · CBA (Companhia Brasileira de Alumínio)
 - **Garantia da Qualidade** · Clarios Energy
 - Inglês avançado (C1)
+- [Currículo em PDF](assets/curriculo-miguel-santos.pdf)
 
 <br>
 
